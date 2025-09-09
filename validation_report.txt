@@ -1,0 +1,8 @@
+Validation Report
+Date            0
+Product         0
+Sales Amount    0
+Region          0
+dtype: int64
+
+No missing values detected ✅
